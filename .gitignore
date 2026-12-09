@@ -1,0 +1,10 @@
+# raw and generated data are not committed: see src/ingest/
+data/
+*.zip
+# Python
+__pycache__/
+.venv/
+*.pyc
+# secrets
+.env
+*.env.json
