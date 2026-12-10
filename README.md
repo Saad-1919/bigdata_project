@@ -10,7 +10,11 @@
 - `curl`, `unzip`, Python 3, DuckDB CLI
 
 ## Dataset
-_To be completed: name, URL, license, download date, size._
+- Name: World Development Indicators (World Bank), 6 indicators + country table (region, income group)
+- URL: `https://api.worldbank.org/v2/en/indicator/<CODE>?downloadformat=csv` (codes in [src/ingest/download.sh](src/ingest/download.sh))
+- License: CC BY 4.0
+- Downloaded: 2026-12-10 (source last updated 2026-11-11); checksums in `src/ingest/SHA256SUMS_2026-12-10`
+- Size: 7 CSV files, 1,484,261 bytes (1.48 MB)
 
 ## Problem statement
 Between 1994 and 2023, did Morocco do better or worse than the median of the World Bank *Lower middle income* countries on growth, unemployment (total and youth), inflation and exports?
