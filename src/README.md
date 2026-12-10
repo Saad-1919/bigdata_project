@@ -13,7 +13,7 @@
 
 The Silver job writes these Iceberg tables (namespace `silver`). The Gold SQL reads only them.
 
-`silver.indicators`: one row per country, year and indicator, years 1994 to 2023, no aggregate, no empty value.
+`silver.indicators`: one row per country, year and indicator, years 1994 to 2023, no aggregate, no empty value. Expected size with the 2026-12-10 download: 34,140 rows.
 
 | Column | Type |
 |---|---|
@@ -22,7 +22,7 @@ The Silver job writes these Iceberg tables (namespace `silver`). The Gold SQL re
 | `indicator_code` | string (e.g. `NY.GDP.MKTP.KD.ZG`) |
 | `value` | double |
 
-`silver.countries`: real countries only (aggregates such as `WLD` removed).
+`silver.countries`: the 217 real countries only (48 aggregates such as `WLD` removed; the code `INX`, "Not classified", is not in the country table either).
 
 | Column | Type |
 |---|---|
