@@ -21,7 +21,9 @@ Between 1994 and 2023, did Morocco do better or worse than the median of the Wor
 The pipeline produces, for each year and indicator, Morocco's value, the group median and the gap between them.
 
 ## S3 paths
-_To be completed: raw (Bronze) and processed (Silver, Gold) prefixes._
+Bucket: `s3://<namespace>/` (Onyxia, `LAB_BUCKET_NAME = KUBERNETES_NAMESPACE`)
+- Raw (Bronze): `s3://<namespace>/bronze/worldbank/` (7 CSV files + `SHA256SUMS`, unchanged)
+- Processed: _to be completed (Silver and Gold Iceberg tables)._
 
 ## Reproduction
 _To be completed: step-by-step commands and restart procedure._

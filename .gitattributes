@@ -1,0 +1,5 @@
+# keep Unix line endings so the scripts run on Onyxia (Linux)
+*.sh  text eol=lf
+*.py  text eol=lf
+*.sql text eol=lf
+*.yaml text eol=lf
