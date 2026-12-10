@@ -1,0 +1,14 @@
+=== Capture 03 - Silver Iceberg sur S3 (Polaris) | 2026-12-10 20:23:12 UTC | namespace user-s-taii-ece ===
+(paths relative to s3://user-s-taii-ece/warehouse/silver/; the 20:14 files come from a first run whose commit failed and are not referenced by the table)
+2026-12-10 20:21:28 21.9 KiB indicators/data/00003-57-d7e0c9c1-f814-4ddd-bcac-747e4abe9d0e-0-00001.parquet
+2026-12-10 20:14:26 42.3 KiB indicators/data/00004-58-953a6367-eba8-43f8-ad32-70b1fec5820f-0-00001.parquet
+2026-12-10 20:21:28 42.3 KiB indicators/data/00004-58-d7e0c9c1-f814-4ddd-bcac-747e4abe9d0e-0-00001.parquet
+2026-12-10 20:14:26 41.1 KiB indicators/data/00005-59-953a6367-eba8-43f8-ad32-70b1fec5820f-0-00001.parquet
+2026-12-10 20:21:28 41.1 KiB indicators/data/00005-59-d7e0c9c1-f814-4ddd-bcac-747e4abe9d0e-0-00001.parquet
+2026-12-10 20:21:43 1.9 KiB indicators/metadata/00000-8382437b-b6ba-46e5-8a89-9cdd23f246ec.metadata.json
+2026-12-10 20:21:29 7.4 KiB indicators/metadata/cfab9430-78ff-4532-8f20-06f7b447c1a6-m0.avro
+2026-12-10 20:21:29 4.4 KiB indicators/metadata/snap-7886849128388698466-1-cfab9430-78ff-4532-8f20-06f7b447c1a6.avro
+2026-12-10 20:21:45 5.5 KiB countries/data/00000-60-036f31bc-f6a5-4c35-9d80-0631884aa284-0-00001.parquet
+2026-12-10 20:21:45 1.9 KiB countries/metadata/00000-e8c088d1-a9b7-4d8d-9f73-186e99d85061.metadata.json
+2026-12-10 20:21:45 7.1 KiB countries/metadata/e11d7af5-0d09-4cd9-aea3-a5d9a8b1d2be-m0.avro
+2026-12-10 20:21:45 4.4 KiB countries/metadata/snap-7488733529808757481-1-e11d7af5-0d09-4cd9-aea3-a5d9a8b1d2be.avro

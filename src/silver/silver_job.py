@@ -20,6 +20,7 @@ import os
 import time
 
 from pyspark.sql import SparkSession, functions as F
+from pyspark.sql.types import StringType, StructField, StructType
 
 INDICATORS = [
     "NY.GDP.PCAP.CD",
@@ -30,6 +31,9 @@ INDICATORS = [
     "NE.EXP.GNFS.ZS",
 ]
 FIRST_YEAR, LAST_YEAR = 1994, 2023
+# Spark takes the column count from the first line, a 3-field metadata line:
+# an explicit wide schema keeps every year column (shorter rows get nulls)
+RAW_SCHEMA = StructType([StructField(f"_c{i}", StringType()) for i in range(100)])
 
 BUCKET = os.environ["LAB_BUCKET_NAME"]
 BRONZE = os.environ.get("BRONZE_PATH", f"s3a://{BUCKET}/bronze/worldbank")
@@ -76,7 +80,7 @@ def build_spark():
 
 def read_indicator(spark, code):
     """One raw file -> long format (country_code, year, indicator_code, value), all rows."""
-    raw = spark.read.option("header", "false").csv(f"{BRONZE}/{code}.csv")
+    raw = spark.read.schema(RAW_SCHEMA).option("header", "false").csv(f"{BRONZE}/{code}.csv")
     # rule 1: the real header is the row starting with "Country Name"
     header = raw.filter(F.col("_c0") == "Country Name").first()
     year_cols = [

@@ -23,7 +23,10 @@ The pipeline produces, for each year and indicator, Morocco's value, the group m
 ## S3 paths
 Bucket: `s3://<namespace>/` (Onyxia, `LAB_BUCKET_NAME = KUBERNETES_NAMESPACE`)
 - Raw (Bronze): `s3://<namespace>/bronze/worldbank/` (7 CSV files + `SHA256SUMS`, unchanged)
-- Processed: _to be completed (Silver and Gold Iceberg tables)._
+- Processed (Silver, Iceberg tables in the Polaris catalog, namespace `silver`):
+  - `s3://<namespace>/warehouse/silver/indicators/` (`data/` Parquet + `metadata/`): 34,140 rows (country_code, year, indicator_code, value)
+  - `s3://<namespace>/warehouse/silver/countries/`: 230 countries with an income group
+- Processed (Gold): _to be completed (Trino tables)._
 
 ## Reproduction
 _To be completed: step-by-step commands and restart procedure._
