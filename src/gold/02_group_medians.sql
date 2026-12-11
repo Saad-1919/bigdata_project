@@ -3,8 +3,8 @@
 -- Exact median (not approx_percentile): the middle value, or the mean of the two middle
 -- values when the count is even, so that DuckDB can recompute it exactly from the raw files.
 
-DROP TABLE IF EXISTS gold.group_medians;
-CREATE TABLE gold.group_medians AS
+-- CREATE OR REPLACE: Polaris forbids DROP TABLE (no purge), the table is replaced in place
+CREATE OR REPLACE TABLE gold.group_medians AS
 WITH ranked AS (
     SELECT i.year, i.indicator_code, i.value,
            row_number() OVER (PARTITION BY i.year, i.indicator_code ORDER BY i.value) AS rn,

@@ -104,7 +104,10 @@ def read_indicator(spark, code):
 
 
 def read_countries(spark):
-    raw = spark.read.option("header", "true").csv(f"{BRONZE}/countries.csv")
+    # 12 SpecialNotes fields span several lines: without multiLine Spark cuts them
+    # into fake country rows (278 rows instead of 265)
+    raw = (spark.read.option("header", "true").option("multiLine", "true")
+           .option("escape", '"').csv(f"{BRONZE}/countries.csv"))
     c = raw.columns  # the first name carries a UTF-8 BOM: select by position
     return raw.select(
         F.col(f"`{c[0]}`").alias("country_code"),

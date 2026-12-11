@@ -3,8 +3,8 @@
 -- gap = Morocco - group median. Higher is better for growth, GDP per capita and exports,
 -- lower is better for unemployment and inflation.
 
-DROP TABLE IF EXISTS gold.morocco_vs_group;
-CREATE TABLE gold.morocco_vs_group AS
+-- CREATE OR REPLACE: Polaris forbids DROP TABLE (no purge), the table is replaced in place
+CREATE OR REPLACE TABLE gold.morocco_vs_group AS
 SELECT m.year,
        m.indicator_code,
        m.value                     AS morocco_value,

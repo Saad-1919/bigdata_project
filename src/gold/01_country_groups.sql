@@ -7,15 +7,15 @@ CREATE SCHEMA IF NOT EXISTS gold;
 
 -- Morocco is "Lower middle income" in the World Bank table. The group is today's one,
 -- not the group of each year (limit written in the report)
-DROP TABLE IF EXISTS gold.group_countries;
-CREATE TABLE gold.group_countries AS
+-- CREATE OR REPLACE: Polaris forbids DROP TABLE (no purge), the table is replaced in place
+CREATE OR REPLACE TABLE gold.group_countries AS
 SELECT country_code, country_name, region
 FROM silver.countries
 WHERE income_group = (SELECT income_group FROM silver.countries WHERE country_code = 'MAR');
 
 -- coverage: a median over few countries is fragile, so keep the count next to it
-DROP TABLE IF EXISTS gold.group_coverage;
-CREATE TABLE gold.group_coverage AS
+-- CREATE OR REPLACE: Polaris forbids DROP TABLE (no purge), the table is replaced in place
+CREATE OR REPLACE TABLE gold.group_coverage AS
 SELECT i.year, i.indicator_code, count(*) AS n_countries
 FROM silver.indicators i
 JOIN gold.group_countries g ON g.country_code = i.country_code

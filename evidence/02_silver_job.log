@@ -1,11 +1,11 @@
-=== Capture 02 - Job Spark Silver | 2026-12-10 20:22:54 UTC | namespace user-s-taii-ece ===
+=== Capture 02 - Job Spark Silver | 2026-12-10 20:33:34 UTC | namespace user-s-taii-ece ===
 $ python src/silver/silver_job.py   (exit code 0)
 --- data quality
 cells read (1994-2023, 6 indicators): 47880
 removed, aggregates:                  8820
 removed, empty values:                4920
 silver.indicators rows:               34140
-country table rows: 278, aggregates removed: 48, silver.countries rows: 230
+country table rows: 265, aggregates removed: 48, silver.countries rows: 217
 |indicator_code   |count|
 |FP.CPI.TOTL.ZG   |5292 |
 |NE.EXP.GNFS.ZS   |5244 |
@@ -25,4 +25,4 @@ country table rows: 278, aggregates removed: 48, silver.countries rows: 230
 |MAR         |1996|FP.CPI.TOTL.ZG|2.98680922773016|
 |MAR         |1997|FP.CPI.TOTL.ZG|1.03819895051613|
 |MAR         |1998|FP.CPI.TOTL.ZG|2.75311330764477|
-duration: 84.0 s
+duration: 57.5 s

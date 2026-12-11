@@ -1,0 +1,21 @@
+=== Capture 05 - Table Gold gold.morocco_vs_group | 2026-12-11 11:45:47 UTC | namespace user-s-taii-ece ===
+ rows | indicators | first_year | last_year
+------+------------+------------+-----------
+  180 |          6 |       1994 |      2023
+(1 row)
+ year |  indicator_code   | morocco | median |   gap   | n_countries
+------+-------------------+---------+--------+---------+-------------
+ 2023 | FP.CPI.TOTL.ZG    |    6.09 |   7.38 |   -1.29 |          43
+ 2023 | NE.EXP.GNFS.ZS    |   42.42 |  23.32 |    19.1 |          43
+ 2023 | NY.GDP.MKTP.KD.ZG |    3.66 |   3.76 |    -0.1 |          47
+ 2023 | NY.GDP.PCAP.CD    | 3813.73 | 2383.9 | 1429.82 |          47
+ 2023 | SL.UEM.1524.ZS    |   21.97 |  10.07 |   11.91 |          45
+ 2023 | SL.UEM.TOTL.ZS    |     8.9 |   5.01 |    3.89 |          45
+(6 rows)
+--- S3: s3://user-s-taii-ece/warehouse/gold/
+2026-12-11 11:44:09 6098 morocco_vs_group-f59e2b03353a40c9870c39ccdb62c4f1/metadata/20261211_114404_00026_952w
+2026-12-11 11:40:34 7476 morocco_vs_group-f59e2b03353a40c9870c39ccdb62c4f1/metadata/48f8dd1a-1158-4ca9-8589-02
+2026-12-11 11:44:08 7478 morocco_vs_group-f59e2b03353a40c9870c39ccdb62c4f1/metadata/7a896034-9156-4417-958b-c2
+2026-12-11 11:44:08 4484 morocco_vs_group-f59e2b03353a40c9870c39ccdb62c4f1/metadata/snap-5501667347719727303-1
+2026-12-11 11:40:34 4483 morocco_vs_group-f59e2b03353a40c9870c39ccdb62c4f1/metadata/snap-6393449232563103495-1
+--- results/morocco_vs_group.csv: 181 lines (header + 180 rows)

@@ -1,0 +1,29 @@
+=== Capture 04 - Gold sur Trino (catalogue lakehouse) | 2026-12-11 11:43:18 UTC | namespace user-s-taii-ece ===
+--- src/gold/01_country_groups.sql
+CREATE SCHEMA
+CREATE TABLE: 47 rows
+CREATE TABLE: 180 rows
+ group_countries | coverage_rows | min_countries
+-----------------+---------------+---------------
+              47 |           180 |            31
+exit=0  duration=21.2 s
+--- src/gold/02_group_medians.sql
+CREATE TABLE: 180 rows
+ median_rows | count_mismatches
+-------------+------------------
+         180 |                0
+exit=0  duration=17.1 s
+--- src/gold/03_morocco_vs_group.sql
+CREATE TABLE: 180 rows
+  indicator_code   | years | years_better | mean_gap
+-------------------+-------+--------------+----------
+ FP.CPI.TOTL.ZG    |    30 |           30 |    -3.96
+ NE.EXP.GNFS.ZS    |    30 |           19 |     2.92
+ NY.GDP.MKTP.KD.ZG |    30 |           13 |    -0.41
+ NY.GDP.PCAP.CD    |    30 |           30 |  1301.17
+ SL.UEM.1524.ZS    |    30 |            0 |     9.25
+ SL.UEM.TOTL.ZS    |    30 |            0 |     5.22
+exit=0  duration=15.4 s
+
+Note: a first run at 11:41 failed with "Failed to drop table": Polaris refuses DROP TABLE
+(DROP_WITH_PURGE_ENABLED is off). The SQL files now use CREATE OR REPLACE TABLE instead.
