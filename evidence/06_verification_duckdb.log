@@ -1,4 +1,17 @@
-=== Capture 06 - Independent check with DuckDB | 2026-12-11 11:54:18 UTC | DuckDB 2.0.1, local run on the raw CSV files ===
+=== Capture 06 - Verification DuckDB independante
+=== 2026-12-11 20:46:37 UTC | namespace user-s-taii-ece
+--- pod vscode-pyspark-859904-0, duckdb v1.5.5
+--- 7 CSV bruts copies de s3://user-s-taii-ece/bronze/
+    worldbank/, sha256 : OK
 --- duckdb < src/verify/verify_duckdb.sql
-rows_compared, matched, mismatches, max_median_diff = 180, 180, 0, 0.0
---- results/verification.csv: 181 lines (header + 180 rows)
+┌───────────────┬─────────┬────────────┬─────────────────┐
+│ rows_compared │ matched │ mismatches │ max_median_diff │
+│     int64     │  int64  │   int64    │     double      │
+├───────────────┼─────────┼────────────┼─────────────────┤
+│           180 │     180 │          0 │             0.0 │
+└───────────────┴─────────┴────────────┴─────────────────┘
+--- duree : 0.294s
+--- results/verification.csv : 181 lignes
+    identique au fichier du depot : oui
+
+Earlier local run (laptop, DuckDB 2.0.1, 2026-12-11 11:54:18 UTC): same result, 180, 180, 0, 0.0.
