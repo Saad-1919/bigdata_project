@@ -1,0 +1,4 @@
+=== Capture 06 - Independent check with DuckDB | 2026-12-11 11:54:18 UTC | DuckDB 2.0.1, local run on the raw CSV files ===
+--- duckdb < src/verify/verify_duckdb.sql
+rows_compared, matched, mismatches, max_median_diff = 180, 180, 0, 0.0
+--- results/verification.csv: 181 lines (header + 180 rows)
